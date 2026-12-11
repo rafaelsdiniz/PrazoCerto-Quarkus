@@ -207,6 +207,11 @@ e acesse http://localhost:4200.
 **Testes automatizados:**
 
 ```bash
+# uma vez só: chaves do JWT de desenvolvimento (ficam fora do git)
+./scripts/gerar-chaves-jwt.sh
+```
+
+```bash
 ./mvnw test
 ```
 
@@ -218,7 +223,7 @@ e acesse http://localhost:4200.
 | `PORT` | Porta HTTP | `8080` |
 | `CORS_ORIGINS` | Endereço do front-end | `http://localhost:4200` |
 | `DB_GENERATION` | Em produção: `update` preserva os dados; `drop-and-create` recria e carrega a demonstração | `update` |
-| `JWT_PRIVATE_KEY_LOCATION`, `JWT_PUBLIC_KEY_LOCATION` | Chaves do JWT | chaves de desenvolvimento |
+| `JWT_PRIVATE_KEY_LOCATION`, `JWT_PUBLIC_KEY_LOCATION` | Chaves do JWT | `keys/` (gere com `scripts/gerar-chaves-jwt.sh`) |
 | `DEC_URL`, `DEC_TOKEN` | Integração com o DEC Monitor | desligada |
 | `DEC_DEMO` | Comunicações fictícias (demonstração) | `false` |
 | `DEEPSEEK_API_KEY` | IA na leitura de guias e no assistente | modo local |

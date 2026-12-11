@@ -49,3 +49,10 @@ nb-configuration.xml
 
 # Arquivos enviados em desenvolvimento
 uploads/
+
+# Chaves do JWT (geradas por scripts/gerar-chaves-jwt.sh)
+keys/
+*.pem
+
+# Arquivos enviados pela aplicação em desenvolvimento
+uploads/
